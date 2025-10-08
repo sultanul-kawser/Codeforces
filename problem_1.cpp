@@ -42,6 +42,7 @@ void ans()
         }
     }
     cout << "Case " << cnt << ": Humanity is doomed!\n";
+    cnt++;
 }
 int main()
 {
